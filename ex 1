@@ -1,0 +1,5 @@
+first = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+second = ["day", "day", "sday", "nesday", "rsday", "day", "urday"]
+
+days = [a + b for a, b in zip(first, second)]
+print(days)
