@@ -1,0 +1,13 @@
+numbers = []
+
+while True:
+    value = input("Enter a number (or 'end'): ")
+    if value.lower() == "end":
+        break
+    try:
+        numbers.append(float(value))
+    except ValueError:
+        print("Please enter a valid number.")
+
+print(numbers)
+print(sum(numbers))
