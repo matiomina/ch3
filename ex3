@@ -1,0 +1,20 @@
+seen = set()
+duplicates = 0
+
+while True:
+    value = input("Enter a number (or 'end'): ")
+    if value.lower() == "end":
+        break
+    try:
+        number = int(value)
+    except ValueError:
+        print("Please enter a valid integer.")
+        continue
+
+    if number in seen:
+        duplicates += 1
+    else:
+        seen.add(number)
+
+print(seen)
+print("Duplicates skipped:", duplicates)
